@@ -1,0 +1,41 @@
+import React from 'react';
+import Icon from './Icon';
+import { assignedEvents } from '../data/mockData';
+import '../styles/MyEvents.css';
+
+export default function MyEvents({ onOpenEvent }) {
+  return (
+    <div className="page">
+      <div className="page-header">
+        <h1 className="page-title">My Events</h1>
+        <p className="page-sub">Events assigned to you for QR scanning</p>
+      </div>
+
+      <div className="event-grid">
+        {assignedEvents.map(event => (
+          <article key={event.id} className="event-card">
+            <div className="event-card-head">
+              <h3 className="event-name">{event.name}</h3>
+              <span className={`pill pill-${event.status}`}>{event.status}</span>
+            </div>
+
+            <div className="event-meta">
+              <div className="event-meta-row">
+                <Icon name="calendar" size={16} color="#64748b" />
+                <span>{event.date}</span>
+              </div>
+              <div className="event-meta-row">
+                <Icon name="location" size={16} color="#64748b" />
+                <span>{event.venue}</span>
+              </div>
+            </div>
+
+            <button className="btn-primary" onClick={() => onOpenEvent(event.id)}>
+              View Event
+            </button>
+          </article>
+        ))}
+      </div>
+    </div>
+  );
+}

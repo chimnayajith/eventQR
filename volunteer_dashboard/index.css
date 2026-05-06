@@ -1,0 +1,45 @@
+export const volunteer = {
+  name: 'Alice Cooper',
+  email: 'alice.cooper@eventqr.io',
+  initials: 'AC',
+  role: 'Volunteer'
+};
+
+export const assignedEvents = [
+  {
+    id: 'evt-001',
+    name: 'Tech Conference 2026',
+    description: 'Annual flagship technology conference featuring keynotes, workshops, and a closing showcase.',
+    date: 'May 15, 2026',
+    venue: 'Convention Center',
+    status: 'active',
+    sessions: [
+      { id: 's-101', name: 'Opening Keynote', start: '09:00 AM', end: '10:00 AM', scanned: 142, total: 180, status: 'live' },
+      { id: 's-102', name: 'AI in Production Workshop', start: '10:30 AM', end: '12:30 PM', scanned: 86, total: 120, status: 'live' },
+      { id: 's-103', name: 'Hackathon Kickoff', start: '02:00 PM', end: '03:30 PM', scanned: 0, total: 200, status: 'upcoming' },
+      { id: 's-104', name: 'Closing Showcase', start: '05:00 PM', end: '06:30 PM', scanned: 0, total: 250, status: 'upcoming' }
+    ]
+  },
+  {
+    id: 'evt-002',
+    name: 'AI Summit 2026',
+    description: 'A focused summit on the frontiers of applied AI across industry verticals.',
+    date: 'June 20, 2026',
+    venue: 'Grand Hotel',
+    status: 'upcoming',
+    sessions: [
+      { id: 's-201', name: 'State of LLMs', start: '10:00 AM', end: '11:30 AM', scanned: 0, total: 90, status: 'upcoming' },
+      { id: 's-202', name: 'Agentic Systems Panel', start: '01:00 PM', end: '02:30 PM', scanned: 0, total: 90, status: 'upcoming' }
+    ]
+  }
+];
+
+export const recentScans = [
+  { id: 'sc-1', participant: 'Aarav Sharma', email: 'aarav.s@example.com', sessionId: 's-102', session: 'AI in Production Workshop', time: '11:42 AM', status: 'success' },
+  { id: 'sc-2', participant: 'Diya Patel', email: 'diya.p@example.com', sessionId: 's-102', session: 'AI in Production Workshop', time: '11:38 AM', status: 'success' },
+  { id: 'sc-3', participant: 'Rohan Iyer', email: 'rohan.i@example.com', sessionId: 's-102', session: 'AI in Production Workshop', time: '11:35 AM', status: 'duplicate' },
+  { id: 'sc-4', participant: 'Meera Nair', email: 'meera.n@example.com', sessionId: 's-102', session: 'AI in Production Workshop', time: '11:30 AM', status: 'success' },
+  { id: 'sc-5', participant: 'Unknown Token', email: '—', sessionId: 's-102', session: 'AI in Production Workshop', time: '11:28 AM', status: 'invalid' },
+  { id: 'sc-6', participant: 'Kabir Singh', email: 'kabir.s@example.com', sessionId: 's-101', session: 'Opening Keynote', time: '09:14 AM', status: 'success' },
+  { id: 'sc-7', participant: 'Ananya Rao', email: 'ananya.r@example.com', sessionId: 's-101', session: 'Opening Keynote', time: '09:08 AM', status: 'success' }
+];
