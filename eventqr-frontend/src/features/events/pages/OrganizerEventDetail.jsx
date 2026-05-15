@@ -553,7 +553,13 @@ export default function OrganizerEventDetail() {
               
             </div>
           </div>
-          <p className={styles.description}>{eventData.description}</p>
+          {/* <p className={styles.description}>{eventData.description}</p> */}
+          <div
+            className={styles.description}
+            dangerouslySetInnerHTML={{
+              __html: eventData.description,
+            }}
+          />
 
           <div className={styles.statsGrid}>
             <div className={styles.statCard}>
